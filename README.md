@@ -5,7 +5,7 @@
 
 <!-- readme-typing-svg: https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=2000&color=9A3412&center=true&vCenter=true&width=435&lines=Welcome+to+my+profile;Keep+building%2C+keep+learning;Thanks+for+stopping+by" alt="Typing welcome message" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=2000&color=9A3412&center=true&vCenter=true&width=435&lines=Nice+to+meet+you;Keep+building%2C+keep+learning;Thanks+for+stopping+by" alt="Typing welcome message" />
 </p>
 
 I am a master student currently studying computer science in Hong Kong, hoping to make technology helps more people in need.
