@@ -43,6 +43,10 @@ I am a master student currently studying computer science in Hong Kong, hoping t
 
 ---
 
+<p align="center"> <img src="https://maiscorehub.bakapiano.com/stats/HE6mKn0QVLQG07XRRt10v3tCyQ3OI4in/card.svg?theme=light" alt="stats" /> </p>
+
+---
+
 <h3 align="left">📊 GitHub Stats & Activities:</h3>
 
 <!-- 新增：真实统计卡片，theme=transparent 自动适配深浅色；使用活跃维护的继任服务 -->
@@ -60,4 +64,3 @@ I am a master student currently studying computer science in Hong Kong, hoping t
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2C6A0,100:E8B98C&height=100&section=footer" width="100%" alt="" />
 
 ---
-<p align="center"> <img src="https://maiscorehub.bakapiano.com/stats/HE6mKn0QVLQG07XRRt10v3tCyQ3OI4in/card.svg?theme=light" alt="stats" /> </p>
