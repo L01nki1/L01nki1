@@ -59,3 +59,5 @@ I am a master student currently studying computer science in Hong Kong, hoping t
 <!-- capsule-render footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2C6A0,100:E8B98C&height=100&section=footer" width="100%" alt="" />
 
+---
+<p align="center"> <img src="https://maiscorehub.bakapiano.com/stats/HE6mKn0QVLQG07XRRt10v3tCyQ3OI4in/card.svg?theme=light" alt="stats" /> </p>
