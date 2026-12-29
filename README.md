@@ -41,7 +41,7 @@ I am a master student currently studying computer science in Hong Kong, hoping t
 </p>
 
 ---
-<span class="emoji emoji1f31f"></span> about maimai
+<h3 align="left"> 🌸 About maimai
 <p align="center"> <img src="https://maiscorehub.bakapiano.com/stats/HE6mKn0QVLQG07XRRt10v3tCyQ3OI4in/card.svg?theme=light" alt="stats" /> </p>
 
 ---
